@@ -118,7 +118,7 @@ class MainActivity : AppCompatActivity() {
 
         val scrollView = ScrollView(this).apply {
             setBackgroundColor(bgColor)
-            fillViewport = true
+            isFillViewport = true
             layoutDirection = View.LAYOUT_DIRECTION_RTL
         }
 
